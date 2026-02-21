@@ -13,18 +13,27 @@
 
     <form>
         <div class="input-group">
-            <input type="text" required>
+            <input type="text" id="name" required>
             <label>Full Name</label>
+            <p id="nError">Name must be more than 3 characters </p>
         </div>
 
         <div class="input-group">
-            <input type="email" required>
+            <input id="email" type="email" required>
+            <p id="email-error">the email address is not valid </p>
             <label>Email Address</label>
         </div>
 
         <div class="input-group">
-            <input type="password" required>
+            <input type="password" id="password" required>
             <label>Create Password</label>
+            <ol>
+                <li class="pError">it must have more than 7 characters</li>
+                <li class="pError">it must have one alphabet small and big</li>
+                <li class="pError">it must have one number</li>
+                <li class="pError">it must have special character</li>
+                <li class="pError">it must not have consecutive leeters</li>
+            </ol>
         </div>
 
         <select required>
@@ -38,6 +47,6 @@
         <button type="submit">Register</button>
     </form>
 </div>
-
+<script src="ui-logic.js"></script>
 </body>
 </html>

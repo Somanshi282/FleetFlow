@@ -14,13 +14,21 @@
 
     <form id="loginForm">
         <div class="input-group">
-            <input type="email" required>
+            <input id="email" type="email" required>
             <label>Email Address</label>
+            <p id="email-error">enter the email properly</p>
         </div>
 
         <div class="input-group">
-            <input type="password" required>
+            <input type="password" id="password" required>
             <label>Password</label>
+            <ol>
+                <li class="pError">it must have more than 7 characters</li>
+                <li class="pError">it must have one alphabet small and big</li>
+                <li class="pError">it must have one number</li>
+                <li class="pError">it must have special character</li>
+                <li class="pError">it must not have consecutive leeters</li>
+            </ol>
         </div>
 
         <button type="submit">Login</button>
@@ -37,21 +45,8 @@
     </div>
 </div>
 
-<script>
-document.getElementById("loginForm").addEventListener("submit", function(e){
-    e.preventDefault();
+<script src="ui-logic.js">
 
-    // Simulate new user
-    document.getElementById("newUserModal").classList.add("show");
-});
-
-function closeModal(){
-    document.getElementById("newUserModal").classList.remove("show");
-}
-
-function goToRegister(){
-    window.location.href = "register.html";
-}
 </script>
 
 </body>

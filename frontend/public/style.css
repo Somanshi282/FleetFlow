@@ -121,7 +121,12 @@ button:hover{
     visibility:hidden;
     transition:0.3s;
 }
+#email-error,#nError,.pError{
+    display: none;
+    color: rgb(174, 73, 73);
+    font-size: 10pt;
 
+}
 .modal.show{
     opacity:1;
     visibility:visible;

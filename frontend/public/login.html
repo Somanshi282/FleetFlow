@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FleetFlow Secure Access</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="login-card">
+    <h1>FleetFlow</h1>
+    <p class="subtitle">Modular Fleet & Logistics System</p>
+
+    <form id="loginForm">
+        <div class="input-group">
+            <input type="email" required>
+            <label>Email Address</label>
+        </div>
+
+        <div class="input-group">
+            <input type="password" required>
+            <label>Password</label>
+        </div>
+
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+<!-- NEW USER MODAL -->
+<div class="modal" id="newUserModal">
+    <div class="modal-content">
+        <h3>🚫 Account Not Found</h3>
+        <p>Looks like you're new to FleetFlow.</p>
+        <button class="register-btn" onclick="goToRegister()">Create Account</button>
+        <button class="cancel-btn" onclick="closeModal()">Cancel</button>
+    </div>
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    // Simulate new user
+    document.getElementById("newUserModal").classList.add("show");
+});
+
+function closeModal(){
+    document.getElementById("newUserModal").classList.remove("show");
+}
+
+function goToRegister(){
+    window.location.href = "register.html";
+}
+</script>
+
+</body>
+</html>

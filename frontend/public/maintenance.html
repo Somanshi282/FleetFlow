@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Maintenance - Fleet Flow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <h2 class="logo">Fleet Flow</h2>
+  <ul class="menu">
+    <li onclick="window.location.href='index.html'">Dashboard</li>
+    <li onclick="window.location.href='vehicle-registry.html'">Vehicle Registry</li>
+    <li onclick="window.location.href='trip-dispatcher.html'">Trip Dispatcher</li>
+        <li class="active">Maintenance</li>
+    <li onclick="window.location.href='trip-expense.html'">Trip & Expense</li>
+    <li onclick="window.location.href='performance.html'">Performance</li>
+      <li onclick="window.location.href='analytics.html'">Analytics</li>
+  </ul>
+</aside>
+
+<!-- Main -->
+<main class="main">
+
+  <div class="header">
+    <h1>Maintenance Logs</h1>
+    <button class="btn-primary" onclick="openForm()">Create New Service</button>
+  </div>
+
+  <!-- Form Panel -->
+  <div class="form-panel" id="serviceForm">
+    <h3>New Service</h3>
+    <input type="text" id="vehicle" placeholder="Vehicle Name">
+    <input type="text" id="issue" placeholder="Issue / Service">
+    <input type="date" id="date">
+    <input type="number" id="cost" placeholder="Cost">
+    <button onclick="saveService()">Create</button>
+    <button onclick="closeForm()">Cancel</button>
+  </div>
+
+  <!-- Table -->
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Vehicle</th>
+          <th>Issue</th>
+          <th>Date</th>
+          <th>Cost</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="serviceTable"></tbody>
+    </table>
+  </div>
+
+</main>
+</div>
+
+<script src="maintenance.js"></script>
+</body>
+</html>

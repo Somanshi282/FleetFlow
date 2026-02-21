@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Performance - Fleet Flow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+  <h2 class="logo">Fleet Flow</h2>
+  <ul class="menu">
+    <li onclick="window.location.href='index.html'">Dashboard</li>
+    <li onclick="window.location.href='vehicle-registry.html'">Vehicle Registry</li>
+    <li onclick="window.location.href='trip-dispatcher.html'">Trip Dispatcher</li>
+    <li onclick="window.location.href='maintenance.html'">Maintenance</li>
+    <li onclick="window.location.href='trip-expense.html'">Trip & Expense</li>
+    <li class="active">Performance</li>
+    <li onclick="window.location.href='analytics.html'">Analytics</li>
+  </ul>
+</aside>
+
+<main class="main">
+
+<div class="header">
+  <h1>Driver Performance & Safety</h1>
+  <button class="btn-primary" onclick="openDriverForm()">Add Driver</button>
+</div>
+
+<div class="form-panel" id="driverForm">
+  <input type="text" id="driverName" placeholder="Driver Name">
+  <input type="text" id="license" placeholder="License Number">
+  <input type="number" id="score" placeholder="Safety Score (%)">
+  <input type="number" id="complaints" placeholder="Complaints">
+  <button onclick="saveDriver()">Create</button>
+  <button onclick="closeDriverForm()">Cancel</button>
+</div>
+
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>License #</th>
+<th>Safety Score</th>
+<th>Complaints</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="driverTable"></tbody>
+</table>
+</div>
+
+</main>
+</div>
+
+<script src="performance.js"></script>
+</body>
+</html>

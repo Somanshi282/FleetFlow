@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vehicle Registry</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">Fleet Flow</h2>
+    <ul class="menu">
+      <li>
+      <a href="index.html">Dashboard</a>
+    </li>
+
+    <li class="active">
+      <a href="vehicle-registry.html">Vehicle Registry</a>
+    </li>
+
+      <li onclick="window.location.href='trip-dispatcher.html'">Trip Dispatcher</li>
+        <li onclick="window.location.href='maintenance.html'">Maintenance</li>
+  <li onclick="window.location.href='trip-expense.html'">Trip & Expense</li>
+     <li onclick="window.location.href='performance.html'">Performance</li>
+      <li onclick="window.location.href='analytics.html'">Analytics</li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Top -->
+    <div class="topbar">
+      <h1>Vehicle Registry</h1>
+      <button class="btn-primary" onclick="openModal()">+ New Vehicle</button>
+    </div>
+
+    <!-- Vehicle Table -->
+    <div class="table-container">
+      <table id="vehicleTable">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Plate</th>
+            <th>Model</th>
+            <th>Type</th>
+            <th>Capacity</th>
+            <th>Odometer</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>MH 00</td>
+            <td>2017</td>
+            <td>Mini</td>
+            <td>5 ton</td>
+            <td>79000</td>
+            <td>Idle</td>
+            <td><button onclick="deleteRow(this)">X</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+</div>
+
+<!-- Modal Form -->
+<div class="modal" id="vehicleModal">
+  <div class="modal-content">
+    <h2>New Vehicle Registration</h2>
+
+    <input type="text" id="plate" placeholder="License Plate">
+    <input type="text" id="model" placeholder="Model">
+    <input type="text" id="type" placeholder="Type">
+    <input type="text" id="capacity" placeholder="Max Payload">
+    <input type="number" id="odometer" placeholder="Initial Odometer">
+
+    <div class="modal-buttons">
+      <button class="btn-primary" onclick="saveVehicle()">Save</button>
+      <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="vehicle.js"></script>
+</body>
+</html>

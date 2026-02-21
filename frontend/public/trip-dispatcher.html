@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trip Dispatcher - Fleet Flow</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animations.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">Fleet Flow</h2>
+    <ul class="menu">
+      <li onclick="window.location.href='index.html'">Dashboard</li>
+      <li onclick="window.location.href='vehicle-registry.html'">Vehicle Registry</li>
+      <li class="active">Trip Dispatcher</li>
+        <li onclick="window.location.href='maintenance.html'">Maintenance</li>
+  <li onclick="window.location.href='trip-expense.html'">Trip & Expense</li>
+      <li onclick="window.location.href='performance.html'">Performance</li>
+      <li onclick="window.location.href='analytics.html'">Analytics</li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main">
+
+    <div class="topbar">
+      <h2>Trip Dispatcher</h2>
+    </div>
+
+    <!-- Trip Form -->
+    <div class="table-container">
+      <h3>Create New Trip</h3>
+
+      <input type="text" id="vehicle" placeholder="Vehicle Number"><br><br>
+      <input type="text" id="driver" placeholder="Driver Name"><br><br>
+      <input type="text" id="origin" placeholder="Origin"><br><br>
+      <input type="text" id="destination" placeholder="Destination"><br><br>
+      <input type="number" id="distance" placeholder="Distance (km)"><br><br>
+
+      <button class="btn-primary" onclick="createTrip()">Dispatch Trip</button>
+    </div>
+
+    <!-- Trip List -->
+    <div class="table-container" style="margin-top:20px;">
+      <h3>Dispatched Trips</h3>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Vehicle</th>
+            <th>Driver</th>
+            <th>Route</th>
+            <th>Distance</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="tripList"></tbody>
+      </table>
+    </div>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

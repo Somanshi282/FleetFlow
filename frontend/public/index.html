@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fleet Flow Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS Connection -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animations.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">Fleet Flow</h2>
+    <ul class="menu">
+      <li class="active">Dashboard</li>
+      <li onclick="window.location.href='vehicle-registry.html'">
+  Vehicle Registry
+</li>
+      <li onclick="window.location.href='trip-dispatcher.html'">Trip Dispatcher</li>
+        <li onclick="window.location.href='maintenance.html'">Maintenance</li>
+  <li onclick="window.location.href='trip-expense.html'">Trip & Expense</li>
+      <li onclick="window.location.href='performance.html'">Performance</li>
+      <li onclick="window.location.href='analytics.html'">Analytics</li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Topbar -->
+    <div class="topbar">
+      <input type="text" placeholder="Search vehicles, drivers, trips...">
+      <div>
+        <button class="btn-primary">+ New Trip</button>
+        <button class="btn-secondary">New Vehicle</button>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+      <h1>Dashboard</h1>
+      <p>Fleet overview and trip management</p>
+    </div>
+
+    <!-- Cards -->
+    <div class="cards">
+      <div class="card">
+        <h3>Active Fleet</h3>
+        <p class="number">234</p>
+      </div>
+
+      <div class="card warning">
+        <h3>Maintenance Alerts</h3>
+        <p class="number">180</p>
+      </div>
+
+      <div class="card purple">
+        <h3>Pending Cargo</h3>
+        <p class="number">20</p>
+      </div>
+
+      <div class="card success">
+        <h3>Trips Today</h3>
+        <p class="number">56</p>
+      </div>
+    </div>
+
+    <!-- Table -->
+    <div class="table-container">
+      <h3>Recent Trips</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Trip</th>
+            <th>Vehicle</th>
+            <th>Driver</th>
+            <th>Route</th>
+            <th>Distance</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#1</td>
+            <td>TRK-4521</td>
+            <td>John Doe</td>
+            <td>New York → Boston</td>
+            <td>215 mi</td>
+            <td><span class="badge ontrip">On Trip</span></td>
+          </tr>
+          <tr>
+            <td>#2</td>
+            <td>TRK-7832</td>
+            <td>Sarah Chen</td>
+            <td>Chicago → Detroit</td>
+            <td>282 mi</td>
+            <td><span class="badge completed">Completed</span></td>
+          </tr>
+          <tr>
+            <td>#3</td>
+            <td>VAN-1190</td>
+            <td>Mike Ross</td>
+            <td>LA → San Diego</td>
+            <td>120 mi</td>
+            <td><span class="badge ontrip">On Trip</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+</div>
+
+<!-- JS Connection -->
+<script src="app.js"></script>
+
+</body>
+</html>

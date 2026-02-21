@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Trip & Expense - Fleet Flow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <h2 class="logo">Fleet Flow</h2>
+  <ul class="menu">
+    <li onclick="window.location.href='index.html'">Dashboard</li>
+    <li onclick="window.location.href='vehicle-registry.html'">Vehicle Registry</li>
+    <li onclick="window.location.href='trip-dispatcher.html'">Trip Dispatcher</li>
+    <li onclick="window.location.href='maintenance.html'">Maintenance</li>
+    <li class="active">Trip & Expense</li>
+    <li onclick="window.location.href='performance.html'">Performance</li>
+      <li onclick="window.location.href='analytics.html'">Analytics</li>
+  </ul>
+</aside>
+
+<!-- Main -->
+<main class="main">
+
+  <div class="header">
+    <h1>Trip & Expense</h1>
+    <button class="btn-primary" onclick="openExpenseForm()">Add an Expense</button>
+  </div>
+
+  <!-- Expense Form Panel -->
+  <div class="form-panel" id="expenseForm">
+    <h3>New Expense</h3>
+    <input type="text" id="tripId" placeholder="Trip ID">
+    <input type="text" id="driver" placeholder="Driver Name">
+    <input type="number" id="distance" placeholder="Distance (km)">
+    <input type="number" id="fuelCost" placeholder="Fuel Cost">
+    <input type="number" id="miscCost" placeholder="Misc Expense">
+    <button onclick="saveExpense()">Create</button>
+    <button onclick="closeExpenseForm()">Cancel</button>
+  </div>
+
+  <!-- Expense Table -->
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Trip ID</th>
+          <th>Driver</th>
+          <th>Distance</th>
+          <th>Fuel Cost</th>
+          <th>Misc Expense</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="expenseTable"></tbody>
+    </table>
+  </div>
+
+</main>
+</div>
+
+<script src="trip-expense.js"></script>
+</body>
+</html>

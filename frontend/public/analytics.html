@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Analytics - Fleet Flow</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+  <h2 class="logo">Fleet Flow</h2>
+  <ul class="menu">
+    <li onclick="window.location.href='index.html'">Dashboard</li>
+    <li onclick="window.location.href='vehicle-registry.html'">Vehicle Registry</li>
+    <li onclick="window.location.href='trip-dispatcher.html'">Trip Dispatcher</li>
+    <li onclick="window.location.href='maintenance.html'">Maintenance</li>
+    <li onclick="window.location.href='trip-expense.html'">Trip & Expense</li>
+    <li onclick="window.location.href='performance.html'">Performance</li>
+    <li class="active">Analytics</li>
+  </ul>
+</aside>
+
+<main class="main">
+
+<div class="header">
+  <h1>Operational Analytics & Financial Reports</h1>
+</div>
+
+<!-- Summary Cards -->
+<div class="cards">
+  <div class="card">
+    <h3>Total Fuel Cost</h3>
+    <p class="number" id="fuelTotal">0</p>
+  </div>
+
+  <div class="card purple">
+    <h3>Total Maintenance</h3>
+    <p class="number" id="maintenanceTotal">0</p>
+  </div>
+
+  <div class="card success">
+    <h3>Total Trips</h3>
+    <p class="number" id="tripTotal">0</p>
+  </div>
+</div>
+
+<!-- Graph Section -->
+<div class="charts">
+
+  <div class="chart-box">
+    <h3>Fuel Expense Trend</h3>
+    <canvas id="fuelChart"></canvas>
+  </div>
+
+  <div class="chart-box">
+    <h3>Maintenance Cost Distribution</h3>
+    <canvas id="maintenanceChart"></canvas>
+  </div>
+
+</div>
+
+</main>
+</div>
+
+<script src="analytics.js"></script>
+</body>
+</html>

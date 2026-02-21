@@ -96,7 +96,7 @@ if (document.getElementById("loginForm")) {
         // Store user data in localStorage for dashboard
         localStorage.setItem('user', JSON.stringify(result.user));
         // Redirect to dashboard or home page
-        window.location.href = "dashboard.html";
+        window.location.href = "../../../index.html";
       } else {
         alert(result.error || "Login failed");
         // Show modal if user not found
